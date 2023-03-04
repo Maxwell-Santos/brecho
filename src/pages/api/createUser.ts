@@ -6,12 +6,9 @@ type Data = {
   name: string
 }
 
-export default async function handler(
-  req: NextApiRequest,
-  res: NextApiResponse<Data>
-) {
-
+export default async function handler( req: NextApiRequest, res: NextApiResponse<Data>){
   const method = req.method
+  
   switch (method) {
     case 'POST':
       const response = await setNewUser(req.body)
@@ -20,7 +17,6 @@ export default async function handler(
           res.status(200).json(data)
         })
         .catch(err => console.error(err))
-
       break;
 
     default:
