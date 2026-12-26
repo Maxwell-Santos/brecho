@@ -19,8 +19,8 @@ export const authOptions: NextAuthOptions = {
     //   },
       
     //   async authorize(credentials, req) {
-    //     const user = { id: "1", email: "usuario2@example.com", password: "123", name: "Maxwell ADM"}
-    //     const user2 = { id: "2", email: "usuario3@example.com", password: "123", name: "Jose"}
+    //     const user = { id: "1", email: "usuario@example.com", password: "123", name: "Maxwell ADM"}
+    //     const user2 = { id: "2", email: "jose@example.com", password: "123", name: "Jose"}
   
     //     if ( credentials?.email == user2.email && credentials?.password == user2.password ) {
     //       // Any object returned will be saved in `user` property of the JWT
